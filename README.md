@@ -39,6 +39,9 @@ I'm a Diploma IV student in Game Technology at Politeknik Negeri Media Kreatif J
 
 
 ## 💼 Game Projects
+<img width="400" height="219" alt="Gameplay Demo" src="https://github.com/user-attachments/assets/7ec2467f-4697-445a-b45d-d327f6e41517" />
+
+[![Available on itch.io](https://img.shields.io/badge/Play%20on-itch.io-FA5C5C?style=for-the-badge&logo=itch.io&logoColor=white)](https://sheyworks.itch.io/tumpeng-harmoni)
 
 
 ## 📫 Let's Connect
