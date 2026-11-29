@@ -8,15 +8,13 @@
 
 ## 👋 About Me
 
-I'm a Diploma IV student in Game Technology at Politeknik Negeri Media Kreatif Jakarta (PoliMedia) with a strong foundation in full-stack web development, UI/UX design, and software engineering. I've been passionate about programming since I was 15, and since then I've worked across internships and contracts, shipping real products for real clients.
-
-Currently serving as **President of the Student Consultative Assembly (MPM)** at PoliMedia, I balance technical work with leadership and community-driven initiatives. 
+I'm a Diploma IV student in Game Technology at Politeknik Negeri Media Kreatif Jakarta (PoliMedia) with a strong foundation in full-stack web development, UI/UX design, and software engineering. 
 
 *"I don't just build features — I build experiences."*
 
 ## 🚀 What I'm Up To
 
-- 🌱 Leveling up my **Game Technology** skills, specifically focusing on **Unity** and **C#**
+- 🌱 Leveling up my **Game Dev** skills, specifically focusing on **Unity** and **C#**
 - 🔐 Planning to dive into **Cybersecurity** and **Machine Learning** in the near future
 - 🤝 Always open to internship, freelance, and collaborative opportunities
 
@@ -39,12 +37,9 @@ Currently serving as **President of the Student Consultative Assembly (MPM)** at
 | **Feb 2024 – Apr 2024** | Junior Software Developer *(Internship)* | Light Code Digital |
 | **Aug 2023 – Feb 2024** | Junior Web Developer *(Internship)* | DAC Solution Informatika |
 
-> 🏗️ **Track Record:** Delivered 4 major company products and 2 client products · Developed 19 responsive landing pages · Handled full-cycle creation: design → dev → QA → deployment
 
 ## 💼 Game Projects
-<p align="center">
-  <img src=".assets/for gif - harmoni tumpeng.gif" width="600" alt="Gameplay">
-</p>
+
 
 ## 📫 Let's Connect
 
