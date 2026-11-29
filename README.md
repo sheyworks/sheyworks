@@ -10,12 +10,10 @@
 
 I'm a Diploma IV student in Game Technology at Politeknik Negeri Media Kreatif Jakarta (PoliMedia) with a strong foundation in full-stack web development, UI/UX design, and software engineering. 
 
-*"I don't just build features — I build experiences."*
-
 ## 🚀 What I'm Up To
 
 - 🌱 Leveling up my **Game Dev** skills, specifically focusing on **Unity** and **C#**
-- 🔐 Planning to dive into **Cybersecurity** and **Machine Learning** in the near future
+- 🔐 Planning to dive into **Cybersecurity**, **Machine Learning** and **Web3 Dev** in the near future
 - 🤝 Always open to internship, freelance, and collaborative opportunities
 
 ## 🛠️ Tech Stack
@@ -38,11 +36,40 @@ I'm a Diploma IV student in Game Technology at Politeknik Negeri Media Kreatif J
 | **Aug 2023 – Feb 2024** | Junior Web Developer *(Internship)* | DAC Solution Informatika |
 
 
-## 💼 Game Projects
-<img width="400" height="219" alt="Gameplay Demo" src="https://github.com/user-attachments/assets/7ec2467f-4697-445a-b45d-d327f6e41517" />
-
-[![Available on itch.io](https://img.shields.io/badge/Play%20on-itch.io-FA5C5C?style=for-the-badge&logo=itch.io&logoColor=white)](https://sheyworks.itch.io/tumpeng-harmoni)
-
+## 🕹️ Game Projects
+<table>
+  <tr>
+    <td align="center" valign="top" width="33%">
+      <img width="100%" alt="RenovAksi Gameplay" src="https://github.com/user-attachments/assets/529dc617-eb32-4409-b9af-d14ed074b145" />
+      <br />
+      <b>🏆 RenovAksi: Desa Pesisir Laut</b>
+      <br />
+      <img src="https://img.shields.io/badge/KMIPN%202026-Best%20Narrative%20%26%20Storytelling-F5B800?style=flat-square&labelColor=222222" alt="KMIPN 2026 Winner" />
+      <p><sub>A narrative coastal-village restoration game focused on storytelling and community choices.</sub></p>
+      <a href="https://sheyworks.itch.io/renovaksi-desa-pesisir-laut">
+        <img src="https://img.shields.io/badge/Play%20on-itch.io-FA5C5C?style=for-the-badge&logo=itch.io&logoColor=white" height="24" alt="Play on itch.io" />
+      </a>
+    </td>
+    <td align="center" valign="top" width="33%">
+      <img width="100%" alt="Harmoni Tumpeng Gameplay" src="https://github.com/user-attachments/assets/7ec2467f-4697-445a-b45d-d327f6e41517" />
+      <br />
+      <b>Harmoni Tumpeng</b>
+      <p><sub>A 2D top-down local co-op rhythm game for 2 players on one keyboard. Team up as two villagers carrying a giant tumpeng to the town square to the beat of the music.</sub></p>
+      <a href="https://sheyworks.itch.io/tumpeng-harmoni">
+        <img src="https://img.shields.io/badge/Play%20on-itch.io-FA5C5C?style=for-the-badge&logo=itch.io&logoColor=white" height="24" alt="Play on itch.io" />
+      </a>
+    </td>
+    <td align="center" valign="top" width="33%">
+      <img width="100%" alt="Spark Scrap Gameplay" src="https://github.com/user-attachments/assets/9e343d32-7f38-47aa-93c0-cdf06cec0614" />
+      <br />
+      <b>Spark Scrap</b>
+      <p><sub>A 3D recycling and resource management game. Collect waste, run it through a sequence of processing machines, and convert it into energy before time runs out.</sub></p>
+      <a href="https://sheyworks.itch.io/sparkscrap">
+        <img src="https://img.shields.io/badge/Play%20on-itch.io-FA5C5C?style=for-the-badge&logo=itch.io&logoColor=white" height="24" alt="Play on itch.io" />
+      </a>
+    </td>
+  </tr>
+</table>
 
 ## 📫 Let's Connect
 
