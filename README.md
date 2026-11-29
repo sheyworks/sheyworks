@@ -41,6 +41,8 @@ Currently serving as **President of the Student Consultative Assembly (MPM)** at
 
 > 🏗️ **Track Record:** Delivered 4 major company products and 2 client products · Developed 19 responsive landing pages · Handled full-cycle creation: design → dev → QA → deployment
 
+## 💼 Game Projects
+![Gameplay](.assets/for gif - harmoni tumpeng.gif)
 
 ## 📫 Let's Connect
 
